@@ -26,6 +26,9 @@ on:
       percent:
         description: "resolution percent (100 = 1080x1920)"
         default: "100"
+      chunk:
+        description: "frames per parallel job (0 = one job per shot)"
+        default: "30"
       assemble:
         description: "run edit.py and upload the MP4"
         type: boolean
@@ -41,7 +44,27 @@ env:
 jobs:
   blender:
     runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
     steps:
+      - uses: actions/checkout@v4
+      - name: Plan frame chunks
+        id: plan
+        run: |
+          python3 - <<'EOF' >> $GITHUB_OUTPUT
+          import json
+          tl = json.load(open("blender/${{ inputs.film }}/audio/timeline.json"))
+          shots = json.loads('${{ inputs.shots }}'); fr = "${{ inputs.frames }}"; ch = int("${{ inputs.chunk }}" or 0)
+          inc = []
+          for s in shots:
+              n = round(tl["shots"][s - 1]["length"] * 30)
+              a, b = (map(int, fr.split("-"))) if fr else (1, n)
+              b = min(b, n); step = ch if ch > 0 else b
+              for x in range(a, b + 1, step):
+                  inc.append({"shot": s, "frames": f"{x}-{min(b, x + step - 1)}"})
+          print("matrix=" + json.dumps({"include": inc}))
+          EOF
+          cat $GITHUB_OUTPUT
       - uses: actions/cache@v4
         id: cache
         with:
@@ -60,8 +83,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix:
-        shot: ${{ fromJSON(inputs.shots) }}
+      matrix: ${{ fromJSON(needs.blender.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
@@ -74,12 +96,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq xvfb libgl1-mesa-dri libegl1 libegl-mesa0 libglx-mesa0 libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 libvulkan1 mesa-vulkan-drivers > /dev/null
           nproc; free -g | head -2
-      - name: Render shot ${{ matrix.shot }}
+      - name: Render shot ${{ matrix.shot }} frames ${{ matrix.frames }}
         run: |
           export LP_NUM_THREADS=$(nproc)
           cd blender/${{ inputs.film }}
-          EXTRA=""
-          [ -n "${{ inputs.frames }}" ] && EXTRA="--frames ${{ inputs.frames }}"
+          EXTRA="--frames ${{ matrix.frames }}"
           start=$(date +%s)
           xvfb-run -a -s "-screen 0 1920x1080x24" ~/blender/blender --background --gpu-backend opengl \
             --python-expr "import bpy; bpy.context.preferences.view.show_splash=False" \
@@ -87,11 +108,11 @@ jobs:
             | grep -E "Fra:|SHOT_DONE|Error|Traceback|Warning: |GPU|OpenGL|renderer" | grep -vE "Sample [0-9]+/|Shadow buffer" | tail -n 60
           end=$(date +%s)
           n=$(ls renders/shot_$(printf %02d ${{ matrix.shot }})/*.jpg | wc -l)
-          echo "BENCH shot ${{ matrix.shot }}: $n frames in $((end-start)) s" | tee -a $GITHUB_STEP_SUMMARY
+          echo "BENCH shot ${{ matrix.shot }} [${{ matrix.frames }}]: $n frames in $((end-start)) s" | tee -a $GITHUB_STEP_SUMMARY
           test "$n" -gt 0
       - uses: actions/upload-artifact@v4
         with:
-          name: shot_${{ matrix.shot }}
+          name: shot_${{ matrix.shot }}_${{ matrix.frames }}
           path: blender/${{ inputs.film }}/renders/shot_*/
           retention-days: 7
 
