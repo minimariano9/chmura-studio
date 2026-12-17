@@ -1,0 +1,845 @@
+{
+ "duration": 53.754,
+ "beats": [
+  {
+   "id": "s01",
+   "start": 0.3,
+   "end": 4.092,
+   "text": "Satyra Pijaństwo Krasickiego wyjaśniona w minecrafcie."
+  },
+  {
+   "id": "s02",
+   "start": 4.692,
+   "end": 8.628,
+   "text": "Skacowany sarmata wspomina koledze wczorajszą imprezę."
+  },
+  {
+   "id": "s03",
+   "start": 9.078,
+   "end": 11.478,
+   "text": "Po tym jak podano obiad,"
+  },
+  {
+   "id": "s04",
+   "start": 11.628,
+   "end": 15.852,
+   "text": "polscy szlachcice upili się szybko i prawie do nieprzytomności."
+  },
+  {
+   "id": "s05",
+   "start": 16.352,
+   "end": 20.144,
+   "text": "W stanie upojenia zaczęli nagle rozprawiać o polityce,"
+  },
+  {
+   "id": "s06",
+   "start": 20.294,
+   "end": 23.462,
+   "text": "o kondycji kraju i przyszłych podbojach."
+  },
+  {
+   "id": "s07",
+   "start": 24.012,
+   "end": 27.708,
+   "text": "Nagle Wojciech, Jan i jeden z sarmatów,"
+  },
+  {
+   "id": "s08",
+   "start": 27.858,
+   "end": 31.122,
+   "text": "wdali się w bójkę o poglądy na temat króla."
+  },
+  {
+   "id": "s09",
+   "start": 31.722,
+   "end": 35.994,
+   "text": "Usłyszawszy wspominki kolegi, sarmata próbuje moralizować,"
+  },
+  {
+   "id": "s10",
+   "start": 36.594,
+   "end": 40.218,
+   "text": "na co drugi szlachcic mówi, że musi się napić."
+  },
+  {
+   "id": "s11",
+   "start": 40.918,
+   "end": 44.158,
+   "text": "Krasicki wyśmiewa obyczaje sarmackie."
+  },
+  {
+   "id": "s12",
+   "start": 44.508,
+   "end": 48.924,
+   "text": "Używa do tego komizmu i karykatury obrazu polskiego szlachcica,"
+  },
+  {
+   "id": "s13",
+   "start": 49.074,
+   "end": 53.154,
+   "text": "który w tekście jedyne, co chce to pić i się wykłócać."
+  }
+ ],
+ "words": [
+  {
+   "w": "Satyra",
+   "start": 0.4,
+   "end": 0.85,
+   "key": false,
+   "beat": "s01",
+   "last": false
+  },
+  {
+   "w": "Pijaństwo",
+   "start": 0.85,
+   "end": 1.35,
+   "key": true,
+   "beat": "s01",
+   "last": false
+  },
+  {
+   "w": "Krasickiego",
+   "start": 1.35,
+   "end": 1.9,
+   "key": true,
+   "beat": "s01",
+   "last": false
+  },
+  {
+   "w": "wyjaśniona",
+   "start": 1.9,
+   "end": 2.387,
+   "key": false,
+   "beat": "s01",
+   "last": false
+  },
+  {
+   "w": "w",
+   "start": 2.387,
+   "end": 2.425,
+   "key": false,
+   "beat": "s01",
+   "last": false
+  },
+  {
+   "w": "minecrafcie",
+   "start": 2.425,
+   "end": 3.237,
+   "key": false,
+   "beat": "s01",
+   "last": true
+  },
+  {
+   "w": "Skacowany",
+   "start": 4.792,
+   "end": 5.367,
+   "key": false,
+   "beat": "s02",
+   "last": false
+  },
+  {
+   "w": "sarmata",
+   "start": 5.367,
+   "end": 5.867,
+   "key": true,
+   "beat": "s02",
+   "last": false
+  },
+  {
+   "w": "wspomina",
+   "start": 5.867,
+   "end": 6.292,
+   "key": false,
+   "beat": "s02",
+   "last": false
+  },
+  {
+   "w": "koledze",
+   "start": 6.292,
+   "end": 6.655,
+   "key": false,
+   "beat": "s02",
+   "last": false
+  },
+  {
+   "w": "wczorajszą",
+   "start": 6.655,
+   "end": 7.167,
+   "key": false,
+   "beat": "s02",
+   "last": false
+  },
+  {
+   "w": "imprezę",
+   "start": 7.167,
+   "end": 7.78,
+   "key": false,
+   "beat": "s02",
+   "last": true
+  },
+  {
+   "w": "Po",
+   "start": 9.178,
+   "end": 9.328,
+   "key": false,
+   "beat": "s03",
+   "last": false
+  },
+  {
+   "w": "tym",
+   "start": 9.328,
+   "end": 9.478,
+   "key": false,
+   "beat": "s03",
+   "last": false
+  },
+  {
+   "w": "jak",
+   "start": 9.478,
+   "end": 9.64,
+   "key": false,
+   "beat": "s03",
+   "last": false
+  },
+  {
+   "w": "podano",
+   "start": 9.64,
+   "end": 10.053,
+   "key": false,
+   "beat": "s03",
+   "last": false
+  },
+  {
+   "w": "obiad",
+   "start": 10.053,
+   "end": 10.54,
+   "key": true,
+   "beat": "s03",
+   "last": true
+  },
+  {
+   "w": "polscy",
+   "start": 11.728,
+   "end": 12.116,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "szlachcice",
+   "start": 12.116,
+   "end": 12.778,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "upili",
+   "start": 12.778,
+   "end": 13.053,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "się",
+   "start": 13.053,
+   "end": 13.165,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "szybko",
+   "start": 13.165,
+   "end": 13.653,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "i",
+   "start": 13.653,
+   "end": 13.716,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "prawie",
+   "start": 13.716,
+   "end": 14.015,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "do",
+   "start": 14.015,
+   "end": 14.091,
+   "key": false,
+   "beat": "s04",
+   "last": false
+  },
+  {
+   "w": "nieprzytomności",
+   "start": 14.091,
+   "end": 14.991,
+   "key": true,
+   "beat": "s04",
+   "last": true
+  },
+  {
+   "w": "W",
+   "start": 16.452,
+   "end": 16.54,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "stanie",
+   "start": 16.54,
+   "end": 16.864,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "upojenia",
+   "start": 16.864,
+   "end": 17.377,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "zaczęli",
+   "start": 17.377,
+   "end": 17.715,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "nagle",
+   "start": 17.715,
+   "end": 17.939,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "rozprawiać",
+   "start": 17.939,
+   "end": 18.427,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "o",
+   "start": 18.427,
+   "end": 18.477,
+   "key": false,
+   "beat": "s05",
+   "last": false
+  },
+  {
+   "w": "polityce",
+   "start": 18.477,
+   "end": 19.177,
+   "key": true,
+   "beat": "s05",
+   "last": true
+  },
+  {
+   "w": "o",
+   "start": 20.394,
+   "end": 20.519,
+   "key": false,
+   "beat": "s06",
+   "last": false
+  },
+  {
+   "w": "kondycji",
+   "start": 20.519,
+   "end": 20.969,
+   "key": false,
+   "beat": "s06",
+   "last": false
+  },
+  {
+   "w": "kraju",
+   "start": 20.969,
+   "end": 21.457,
+   "key": false,
+   "beat": "s06",
+   "last": false
+  },
+  {
+   "w": "i",
+   "start": 21.457,
+   "end": 21.519,
+   "key": false,
+   "beat": "s06",
+   "last": false
+  },
+  {
+   "w": "przyszłych",
+   "start": 21.519,
+   "end": 21.907,
+   "key": false,
+   "beat": "s06",
+   "last": false
+  },
+  {
+   "w": "podbojach",
+   "start": 21.907,
+   "end": 22.607,
+   "key": true,
+   "beat": "s06",
+   "last": true
+  },
+  {
+   "w": "Nagle",
+   "start": 24.112,
+   "end": 24.474,
+   "key": false,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "Wojciech",
+   "start": 24.474,
+   "end": 25.062,
+   "key": true,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "Jan",
+   "start": 25.224,
+   "end": 25.599,
+   "key": true,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "i",
+   "start": 25.599,
+   "end": 25.687,
+   "key": false,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "jeden",
+   "start": 25.687,
+   "end": 25.95,
+   "key": false,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "z",
+   "start": 25.95,
+   "end": 26.012,
+   "key": false,
+   "beat": "s07",
+   "last": false
+  },
+  {
+   "w": "sarmatów",
+   "start": 26.012,
+   "end": 26.787,
+   "key": false,
+   "beat": "s07",
+   "last": true
+  },
+  {
+   "w": "wdali",
+   "start": 27.958,
+   "end": 28.32,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "się",
+   "start": 28.32,
+   "end": 28.445,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "w",
+   "start": 28.445,
+   "end": 28.495,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "bójkę",
+   "start": 28.495,
+   "end": 28.87,
+   "key": true,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "o",
+   "start": 28.87,
+   "end": 28.933,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "poglądy",
+   "start": 28.933,
+   "end": 29.396,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "na",
+   "start": 29.396,
+   "end": 29.471,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "temat",
+   "start": 29.471,
+   "end": 29.721,
+   "key": false,
+   "beat": "s08",
+   "last": false
+  },
+  {
+   "w": "króla",
+   "start": 29.721,
+   "end": 30.233,
+   "key": true,
+   "beat": "s08",
+   "last": true
+  },
+  {
+   "w": "Usłyszawszy",
+   "start": 31.822,
+   "end": 32.372,
+   "key": false,
+   "beat": "s09",
+   "last": false
+  },
+  {
+   "w": "wspominki",
+   "start": 32.372,
+   "end": 32.822,
+   "key": false,
+   "beat": "s09",
+   "last": false
+  },
+  {
+   "w": "kolegi",
+   "start": 32.822,
+   "end": 33.347,
+   "key": false,
+   "beat": "s09",
+   "last": false
+  },
+  {
+   "w": "sarmata",
+   "start": 33.547,
+   "end": 33.972,
+   "key": true,
+   "beat": "s09",
+   "last": false
+  },
+  {
+   "w": "próbuje",
+   "start": 33.972,
+   "end": 34.297,
+   "key": false,
+   "beat": "s09",
+   "last": false
+  },
+  {
+   "w": "moralizować",
+   "start": 34.297,
+   "end": 35.135,
+   "key": true,
+   "beat": "s09",
+   "last": true
+  },
+  {
+   "w": "na",
+   "start": 36.694,
+   "end": 36.894,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "co",
+   "start": 36.894,
+   "end": 37.007,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "drugi",
+   "start": 37.007,
+   "end": 37.269,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "szlachcic",
+   "start": 37.269,
+   "end": 37.694,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "mówi",
+   "start": 37.694,
+   "end": 38.132,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "że",
+   "start": 38.344,
+   "end": 38.469,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "musi",
+   "start": 38.469,
+   "end": 38.681,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "się",
+   "start": 38.681,
+   "end": 38.794,
+   "key": false,
+   "beat": "s10",
+   "last": false
+  },
+  {
+   "w": "napić",
+   "start": 38.794,
+   "end": 39.369,
+   "key": true,
+   "beat": "s10",
+   "last": true
+  },
+  {
+   "w": "Krasicki",
+   "start": 41.018,
+   "end": 41.618,
+   "key": false,
+   "beat": "s11",
+   "last": false
+  },
+  {
+   "w": "wyśmiewa",
+   "start": 41.618,
+   "end": 42.043,
+   "key": false,
+   "beat": "s11",
+   "last": false
+  },
+  {
+   "w": "obyczaje",
+   "start": 42.043,
+   "end": 42.443,
+   "key": false,
+   "beat": "s11",
+   "last": false
+  },
+  {
+   "w": "sarmackie",
+   "start": 42.443,
+   "end": 43.23,
+   "key": true,
+   "beat": "s11",
+   "last": true
+  },
+  {
+   "w": "Używa",
+   "start": 44.608,
+   "end": 44.958,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "do",
+   "start": 44.958,
+   "end": 45.033,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "tego",
+   "start": 45.033,
+   "end": 45.245,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "komizmu",
+   "start": 45.245,
+   "end": 45.808,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "i",
+   "start": 45.808,
+   "end": 45.883,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "karykatury",
+   "start": 45.883,
+   "end": 46.458,
+   "key": true,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "obrazu",
+   "start": 46.458,
+   "end": 46.833,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "polskiego",
+   "start": 46.833,
+   "end": 47.283,
+   "key": false,
+   "beat": "s12",
+   "last": false
+  },
+  {
+   "w": "szlachcica",
+   "start": 47.283,
+   "end": 47.995,
+   "key": false,
+   "beat": "s12",
+   "last": true
+  },
+  {
+   "w": "który",
+   "start": 49.174,
+   "end": 49.474,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "w",
+   "start": 49.474,
+   "end": 49.524,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "tekście",
+   "start": 49.524,
+   "end": 49.861,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "jedyne",
+   "start": 49.861,
+   "end": 50.374,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "co",
+   "start": 50.574,
+   "end": 50.699,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "chce",
+   "start": 50.699,
+   "end": 50.861,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "to",
+   "start": 50.861,
+   "end": 50.974,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "pić",
+   "start": 50.974,
+   "end": 51.411,
+   "key": true,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "i",
+   "start": 51.411,
+   "end": 51.462,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "się",
+   "start": 51.462,
+   "end": 51.574,
+   "key": false,
+   "beat": "s13",
+   "last": false
+  },
+  {
+   "w": "wykłócać",
+   "start": 51.574,
+   "end": 52.299,
+   "key": true,
+   "beat": "s13",
+   "last": true
+  }
+ ]
+}

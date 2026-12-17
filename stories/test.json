@@ -1,0 +1,15 @@
+﻿{
+ "slug": "test",
+ "voice": "pl-PL-MarekNeural",
+ "rate": "+0%",
+ "keywords": ["chmurze", "laptop", "sekund"],
+ "on_screen_title": "Test chmury",
+ "title": "Ten film zrobił się sam 🤯",
+ "caption": "Pierwszy test: pomysł i tekst ode mnie, reszta w chmurze.",
+ "hashtags": ["#ai", "#tiktokpolska", "#ciekawostki", "#dlaciebie"],
+ "beats": [
+  {"id": "hook", "text": "Ten film powstał w chmurze, a mój laptop nawet się nie zagrzał.", "photo": "photos/test_1.png"},
+  {"id": "how", "text": "Ja daję pomysł i tekst, a komputer w internecie robi całą resztę.", "photo": "photos/test_2.png"},
+  {"id": "end", "text": "Całość trwa kilka minut, a nie kilka godzin!", "photo": "photos/test_3.png", "pause": 0.5}
+ ]
+}

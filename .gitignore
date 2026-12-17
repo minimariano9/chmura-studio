@@ -1,0 +1,13 @@
+out/
+.venv/
+__pycache__/
+fonts/
+blender/*/renders/
+blender/*/final/
+blender/*/assets/fonts/ArchivoBlack-Regular.ttf
+
+!blender/*/assets/fonts/
+
+# personal notes and third-party skills stay local
+CLAUDE.md
+.claude/

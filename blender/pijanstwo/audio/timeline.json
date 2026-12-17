@@ -1,0 +1,200 @@
+{
+ "total": 54.354,
+ "voice_file": "audio/voice.mp3",
+ "shots": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "voice_start": 0.3,
+   "voice_len": 3.792,
+   "text": "Satyra Pijaństwo Krasickiego wyjaśniona w minecrafcie.",
+   "phrases": [
+    [
+     0.4,
+     3.237
+    ]
+   ],
+   "length": 4.442
+  },
+  {
+   "shot": 2,
+   "start": 4.442,
+   "voice_start": 4.692,
+   "voice_len": 3.936,
+   "text": "Skacowany sarmata wspomina koledze wczorajszą imprezę.",
+   "phrases": [
+    [
+     4.792,
+     7.78
+    ]
+   ],
+   "length": 4.386
+  },
+  {
+   "shot": 3,
+   "start": 8.828,
+   "voice_start": 9.078,
+   "voice_len": 2.4,
+   "text": "Po tym jak podano obiad,",
+   "phrases": [
+    [
+     9.178,
+     10.54
+    ]
+   ],
+   "length": 2.55
+  },
+  {
+   "shot": 4,
+   "start": 11.378,
+   "voice_start": 11.628,
+   "voice_len": 4.224,
+   "text": "polscy szlachcice upili się szybko i prawie do nieprzytomności.",
+   "phrases": [
+    [
+     11.728,
+     14.991
+    ]
+   ],
+   "length": 4.724
+  },
+  {
+   "shot": 5,
+   "start": 16.102,
+   "voice_start": 16.352,
+   "voice_len": 3.792,
+   "text": "W stanie upojenia zaczęli nagle rozprawiać o polityce,",
+   "phrases": [
+    [
+     16.452,
+     19.177
+    ]
+   ],
+   "length": 3.942
+  },
+  {
+   "shot": 6,
+   "start": 20.044,
+   "voice_start": 20.294,
+   "voice_len": 3.168,
+   "text": "o kondycji kraju i przyszłych podbojach.",
+   "phrases": [
+    [
+     20.394,
+     22.607
+    ]
+   ],
+   "length": 3.718
+  },
+  {
+   "shot": 7,
+   "start": 23.762,
+   "voice_start": 24.012,
+   "voice_len": 3.696,
+   "text": "Nagle Wojciech, Jan i jeden z sarmatów,",
+   "phrases": [
+    [
+     24.112,
+     26.787
+    ]
+   ],
+   "length": 3.846
+  },
+  {
+   "shot": 8,
+   "start": 27.608,
+   "voice_start": 27.858,
+   "voice_len": 3.264,
+   "text": "wdali się w bójkę o poglądy na temat króla.",
+   "phrases": [
+    [
+     27.958,
+     30.233
+    ]
+   ],
+   "length": 3.864
+  },
+  {
+   "shot": 9,
+   "start": 31.472,
+   "voice_start": 31.722,
+   "voice_len": 4.272,
+   "text": "Usłyszawszy wspominki kolegi, sarmata próbuje moralizować,",
+   "phrases": [
+    [
+     31.822,
+     33.347
+    ],
+    [
+     33.547,
+     35.135
+    ]
+   ],
+   "length": 4.872
+  },
+  {
+   "shot": 10,
+   "start": 36.344,
+   "voice_start": 36.594,
+   "voice_len": 3.624,
+   "text": "na co drugi szlachcic mówi, że musi się napić.",
+   "phrases": [
+    [
+     36.694,
+     38.132
+    ],
+    [
+     38.344,
+     39.369
+    ]
+   ],
+   "length": 4.324
+  },
+  {
+   "shot": 11,
+   "start": 40.668,
+   "voice_start": 40.918,
+   "voice_len": 3.24,
+   "text": "Krasicki wyśmiewa obyczaje sarmackie.",
+   "phrases": [
+    [
+     41.018,
+     43.23
+    ]
+   ],
+   "length": 3.59
+  },
+  {
+   "shot": 12,
+   "start": 44.258,
+   "voice_start": 44.508,
+   "voice_len": 4.416,
+   "text": "Używa do tego komizmu i karykatury obrazu polskiego szlachcica,",
+   "phrases": [
+    [
+     44.608,
+     47.995
+    ]
+   ],
+   "length": 4.566
+  },
+  {
+   "shot": 13,
+   "start": 48.824,
+   "voice_start": 49.074,
+   "voice_len": 4.08,
+   "text": "który w tekście jedyne, co chce to pić i się wykłócać.",
+   "phrases": [
+    [
+     49.174,
+     50.374
+    ],
+    [
+     50.574,
+     52.299
+    ]
+   ],
+   "length": 5.53
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+name: Chmura Studio - render
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "story file, e.g. stories/test.json"
+        required: true
+        default: stories/test.json
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      STORY: ${{ inputs.story }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+          mkdir -p fonts
+          curl -fsSL -o fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf \
+            || echo "font download failed: a fallback font will be used"
+
+      - name: Photos from the 'photos' release (optional)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download photos -D photos --skip-existing || echo "no photos release, using committed files"
+
+      - name: Voice
+        run: python voiceover.py "$STORY"
+
+      - name: Render
+        run: python render.py "$STORY"
+
+      - name: Slug
+        id: s
+        run: echo "slug=$(python -c 'import json,sys;print(json.load(open(sys.argv[1],encoding="utf-8-sig"))["slug"])' "$STORY")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/${{ steps.s.outputs.slug }}/
+          retention-days: 14

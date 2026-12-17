@@ -1,0 +1,25 @@
+{
+ "slug": "pijanstwo",
+ "voice": "pl-PL-MarekNeural",
+ "rate": "+0%",
+ "keywords": ["pijaństwo", "krasickiego", "sarmata", "obiad", "nieprzytomności", "polityce", "podbojach", "wojciech", "jan", "bójkę", "króla", "moralizować", "napić", "sarmackie", "karykatury", "pić", "wykłócać"],
+ "on_screen_title": "PIJAŃSTWO",
+ "title": "Pijaństwo Krasickiego w minutę 🍷⚔️ (Minecraft)",
+ "caption": "Sarmaci, obiad, polityka i bójka o króla... a rano? Trzeba się napić. Satyra Krasickiego wyjaśniona w Minecrafcie. Lektura z głowy! 📚",
+ "hashtags": ["#lektury", "#krasicki", "#pijaństwo", "#satyra", "#minecraft", "#szkoła", "#matura", "#polski", "#dlaciebie", "#fyp"],
+ "beats": [
+  {"id": "s01", "text": "Satyra Pijaństwo Krasickiego wyjaśniona w minecrafcie.", "pause": 0.6},
+  {"id": "s02", "text": "Skacowany sarmata wspomina koledze wczorajszą imprezę.", "pause": 0.45},
+  {"id": "s03", "text": "Po tym jak podano obiad,", "pause": 0.15},
+  {"id": "s04", "text": "polscy szlachcice upili się szybko i prawie do nieprzytomności.", "pause": 0.5},
+  {"id": "s05", "text": "W stanie upojenia zaczęli nagle rozprawiać o polityce,", "pause": 0.15},
+  {"id": "s06", "text": "o kondycji kraju i przyszłych podbojach.", "pause": 0.55},
+  {"id": "s07", "text": "Nagle Wojciech, Jan i jeden z sarmatów,", "pause": 0.15},
+  {"id": "s08", "text": "wdali się w bójkę o poglądy na temat króla.", "pause": 0.6},
+  {"id": "s09", "text": "Usłyszawszy wspominki kolegi, sarmata próbuje moralizować,", "pause": 0.6},
+  {"id": "s10", "text": "na co drugi szlachcic mówi, że musi się napić.", "pause": 0.7},
+  {"id": "s11", "text": "Krasicki wyśmiewa obyczaje sarmackie.", "pause": 0.35},
+  {"id": "s12", "text": "Używa do tego komizmu i karykatury obrazu polskiego szlachcica,", "pause": 0.15},
+  {"id": "s13", "text": "który w tekście jedyne, co chce to pić i się wykłócać."}
+ ]
+}

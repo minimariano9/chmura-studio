@@ -1,0 +1,130 @@
+name: Chmura Studio - Blender film
+# Renders a Minecraft-style film made in blender/<film>/ on GitHub runners (no GPU: Eevee on Mesa llvmpipe),
+# one matrix job per shot, then assembles it with blender/<film>/edit.py.
+#   gh workflow run film.yml -f film=pijanstwo -f shots="[1]" -f frames=1-10 -f assemble=false     (benchmark)
+#   gh workflow run film.yml -f film=pijanstwo -f shots="[1,2,3,4,5,6,7,8,9,10,11,12,13]"          (full film)
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: "folder in blender/"
+        required: true
+        default: pijanstwo
+      script:
+        description: "shot script inside the film folder"
+        default: pij_shots.py
+      shots:
+        description: "JSON list of shot numbers"
+        required: true
+        default: "[1]"
+      frames:
+        description: "optional frame range per shot, e.g. 1-10 (empty = whole shot)"
+        default: ""
+      samples:
+        description: "Eevee TAA samples (24 = laptop quality)"
+        default: "24"
+      percent:
+        description: "resolution percent (100 = 1080x1920)"
+        default: "100"
+      assemble:
+        description: "run edit.py and upload the MP4"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+env:
+  BLENDER_VER: "5.3.0"
+  BLENDER_URL: "https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz"
+
+jobs:
+  blender:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VER }}-linux-x64
+      - name: Download Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/blender
+          curl -fsSL "$BLENDER_URL" | tar -xJ -C ~/blender --strip-components=1
+          ~/blender/blender --version | head -1
+
+  shot:
+    needs: blender
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: ${{ fromJSON(inputs.shots) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VER }}-linux-x64
+          fail-on-cache-miss: true
+      - name: Software OpenGL (Mesa llvmpipe) + virtual display
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libgl1-mesa-dri libegl1 libegl-mesa0 libglx-mesa0 libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 libvulkan1 mesa-vulkan-drivers > /dev/null
+          nproc; free -g | head -2
+      - name: Render shot ${{ matrix.shot }}
+        run: |
+          export LP_NUM_THREADS=$(nproc)
+          cd blender/${{ inputs.film }}
+          EXTRA=""
+          [ -n "${{ inputs.frames }}" ] && EXTRA="--frames ${{ inputs.frames }}"
+          start=$(date +%s)
+          xvfb-run -a -s "-screen 0 1920x1080x24" ~/blender/blender --background --gpu-backend opengl \
+            --python-expr "import bpy; bpy.context.preferences.view.show_splash=False" \
+            --python ${{ inputs.script }} -- --shot ${{ matrix.shot }} --samples ${{ inputs.samples }} --percent ${{ inputs.percent }} $EXTRA 2>&1 \
+            | grep -E "Fra:|SHOT_DONE|Error|Traceback|Warning: |GPU|OpenGL|renderer" | grep -vE "Sample [0-9]+/|Shadow buffer" | tail -n 60
+          end=$(date +%s)
+          n=$(ls renders/shot_$(printf %02d ${{ matrix.shot }})/*.jpg | wc -l)
+          echo "BENCH shot ${{ matrix.shot }}: $n frames in $((end-start)) s" | tee -a $GITHUB_STEP_SUMMARY
+          test "$n" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shot_${{ matrix.shot }}
+          path: blender/${{ inputs.film }}/renders/shot_*/
+          retention-days: 7
+
+  edit:
+    needs: shot
+    if: ${{ inputs.assemble }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VER }}-linux-x64
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shot_*
+          path: blender/${{ inputs.film }}/renders
+          merge-multiple: true
+      - name: Fonts + libs
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 libgl1 libegl1 > /dev/null
+          curl -fsSL -o blender/${{ inputs.film }}/assets/fonts/ArchivoBlack-Regular.ttf \
+            https://github.com/google/fonts/raw/main/ofl/archivoblack/ArchivoBlack-Regular.ttf
+          ls blender/${{ inputs.film }}/renders
+      - name: Assemble
+        run: |
+          cd blender/${{ inputs.film }}
+          ~/blender/blender --background --factory-startup --python edit.py -- --out ${{ inputs.film }}.mp4 2>&1 | grep -E "MISSING|OFF|SKIPPED|Error|Traceback|EDIT_DONE"
+          ls -la final
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: blender/${{ inputs.film }}/final/
+          retention-days: 14
